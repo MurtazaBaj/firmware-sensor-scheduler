@@ -6,7 +6,7 @@ Designed as part of a senior firmware engineering challenge, this implementation
 
 ---
 
-## ⚙️ Project Features
+## Project Features
 
 - **Bus Arbitration**: Manages shared I2C and SPI lines with non-blocking reads using semaphores.
 - **ISR Coordination**: Sensor reads are broken into 2-byte transfers, triggered every 100ms via a timer ISR.
@@ -17,7 +17,7 @@ Designed as part of a senior firmware engineering challenge, this implementation
 
 ---
 
-## 🧪 Sensors Supported
+## Sensors Supported
 
 | Sensor      | Bus  | Protocol | Notes                             |
 |-------------|------|----------|-----------------------------------|
@@ -31,7 +31,7 @@ Designed as part of a senior firmware engineering challenge, this implementation
 
 ---
 
-## 🧵 Architecture Overview
+## Architecture Overview
 
 ```txt
 +----------------------+
